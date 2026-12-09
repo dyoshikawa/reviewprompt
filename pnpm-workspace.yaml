@@ -10,14 +10,14 @@ overrides:
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
   vitest: 5.1.2
-  vite-plus: 1.8.0
+  vite-plus: 1.9.0
   "@vitest/coverage-v8": 5.1.2
   # `vp` resolves oxfmt and oxlint from the working directory before its own
   # copies, so a checkout nested in another project would otherwise run that
   # project's formatter and linter. Keep these at the versions vite-plus
   # bundles (its dist/toolchain.json).
-  oxfmt: 0.80.0
-  oxlint: 1.95.0
+  oxfmt: 0.81.0
+  oxlint: 1.96.0
 # Packages declare peer ranges on upstream vite/vitest; the aliased copies satisfy them.
 peerDependencyRules:
   allowAny:
